@@ -12,7 +12,7 @@ This repository contains a simple landing page project built using HTML and CSS.
 
 1. Clone the repository:
    
-    git clone https://github.com/AbishekAbraham12/HTML-CSS-Landing-Page.git
+    git clone https://github.com/AbishekAbraham12/Html-Css-Langing-Page.git
     
 2. Open `index.html` in your browser to view the landing page.
 
